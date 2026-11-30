@@ -1,0 +1,6 @@
+streamlit>=1.38,<2
+python-dotenv>=1,<2
+google-genai>=1,<2
+youtube-transcript-api>=1,<2
+transformers>=4.38,<5
+torch>=2.2,<3
